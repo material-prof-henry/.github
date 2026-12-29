@@ -1,6 +1,6 @@
 # CTISM-Prof-Henry
 
-Organização para agrupar disciplinas do professor @henryzord no CTISM.
+Organização para agrupar disciplinas do professor @henryzord.
 
 Você encontrará nesta página os repositórios organizados por disciplinas.
 
@@ -9,11 +9,15 @@ desenvolvimento, ou por serem repositórios de atividades avaliativas.
 Neste caso, não é o link que está quebrado; é você que não tem permissão 
 para vê-los!
 
-⭐ = boa documentação
+## Legenda
+
+* <img src="images/favicon_ufsm_96x96.png" width="16" height="16" alt="brasão ufsm"> Disciplina da UFSM
+* <img src="images/favicon_iffar_96x96.png" width="16" height="16" alt="brasão iffar"> Disciplina do IFFar
+* ⭐ boa documentação
 
 ## Repositórios por tópicos
 
-### Conceitos do git 
+### <img src="images/favicon_ufsm_96x96.png" width="16" height="16" alt="brasão ufsm"> Conceitos do git 
 
 * [gitEssentials](https://github.com/CTISM-Prof-Henry/gitEssentials) ⭐
 * [pythonPackages](https://github.com/CTISM-Prof-Henry/pythonPackages)
@@ -25,23 +29,23 @@ para vê-los!
 * [menes](https://github.com/CTISM-Prof-Henry/menes)
 * [testeGithubClassroom](https://github.com/CTISM-Prof-Henry/testeGithubClassroom)
 
-### Projetos
+### <img src="images/favicon_ufsm_96x96.png" width="16" height="16" alt="brasão ufsm"> Projetos
 
 * [hall of smells](https://github.com/CTISM-Prof-Henry/hall-of-smells)
 * [hall of smells (site)](https://github.com/CTISM-Prof-Henry/hall-of-smells-site)
 
-### Escrita científica
+### <img src="images/favicon_ufsm_96x96.png" width="16" height="16" alt="brasão ufsm"> Escrita científica
 
 * [research](https://github.com/CTISM-Prof-Henry/research) ⭐
 
-### Engenharia de Software
+### <img src="images/favicon_ufsm_96x96.png" width="16" height="16" alt="brasão ufsm"> Engenharia de Software
 
 * [softwareEngineering](https://github.com/CTISM-Prof-Henry/softwareEngineering) ⭐
 * [softwareTesting](https://github.com/CTISM-Prof-Henry/softwareTesting) ⭐
 * [mkdocsTutorial](https://github.com/CTISM-Prof-Henry/mkdocsTutorial) ⭐
 * [sphinxTutorial](https://github.com/CTISM-Prof-Henry/sphinxTutorial)
 
-### Organização de computadores
+### <img src="images/favicon_ufsm_96x96.png" width="16" height="16" alt="brasão ufsm"> Organização de computadores
 
 * [computerOrganization](https://github.com/CTISM-Prof-Henry/computerOrganization) ⭐
 
@@ -50,7 +54,7 @@ para vê-los!
 * [compilerForNeander](https://github.com/CTISM-Prof-Henry/compilerForNeander)
 
 
-### Algoritmos e Programação
+### <img src="images/favicon_ufsm_96x96.png" width="16" height="16" alt="brasão ufsm"> Algoritmos e Programação
 
 * [algorithmsAndProgramming](https://github.com/CTISM-Prof-Henry/algorithmsAndProgramming)
 
@@ -65,7 +69,7 @@ para vê-los!
 * [c_exercises_project_3](https://github.com/CTISM-Prof-Henry/c_exercises_project_3)
 * [casa_do_dragao](https://github.com/CTISM-Prof-Henry/casa_do_dragao)
 
-### Desenvolvimento frontend
+### <img src="images/favicon_ufsm_96x96.png" width="16" height="16" alt="brasão ufsm"> Desenvolvimento frontend
 
 HTML, CSS, Javascript
 
@@ -82,7 +86,7 @@ HTML, CSS, Javascript
 * [javascript](https://github.com/CTISM-Prof-Henry/javascript)
 * [viagensEmJavascript](https://github.com/CTISM-Prof-Henry/viagensEmJavascript)
 
-### Desenvolvimento de Sistemas para Internet (backend)
+### <img src="images/favicon_ufsm_96x96.png" width="16" height="16" alt="brasão ufsm"> Desenvolvimento backend
 
 * [pythonEssentials](https://github.com/CTISM-Prof-Henry/pythonEssentials) ⭐
 * [pythonBasic](https://github.com/CTISM-Prof-Henry/pythonBasic) ⭐
