@@ -1,6 +1,6 @@
 # material-prof-henry
 
-Organização para agrupar disciplinas do professor @henryzord.
+Organização para agrupar disciplinas do professor [@henryzord](https://github.com/henryzord).
 
 Você encontrará nesta página os repositórios organizados por disciplinas.
 
