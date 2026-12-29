@@ -1,4 +1,4 @@
-# CTISM-Prof-Henry
+# material-henry
 
 Organização para agrupar disciplinas do professor @henryzord.
 
@@ -19,7 +19,7 @@ para vê-los!
 
 ### <img src="images/favicon_ufsm_96x96.png" width="16" height="16" alt="brasão ufsm"> Conceitos do git 
 
-* [gitEssentials](https://github.com/CTISM-Prof-Henry/gitEssentials) ⭐
+* ⭐ [gitEssentials](https://github.com/CTISM-Prof-Henry/gitEssentials) 
 * [pythonPackages](https://github.com/CTISM-Prof-Henry/pythonPackages)
 * [githubWorkflows](https://github.com/CTISM-Prof-Henry/githubWorkflows)
 
@@ -36,18 +36,18 @@ para vê-los!
 
 ### <img src="images/favicon_ufsm_96x96.png" width="16" height="16" alt="brasão ufsm"> Escrita científica
 
-* [research](https://github.com/CTISM-Prof-Henry/research) ⭐
+* ⭐ [research](https://github.com/CTISM-Prof-Henry/research) 
 
 ### <img src="images/favicon_ufsm_96x96.png" width="16" height="16" alt="brasão ufsm"> Engenharia de Software
 
-* [softwareEngineering](https://github.com/CTISM-Prof-Henry/softwareEngineering) ⭐
-* [softwareTesting](https://github.com/CTISM-Prof-Henry/softwareTesting) ⭐
-* [mkdocsTutorial](https://github.com/CTISM-Prof-Henry/mkdocsTutorial) ⭐
+* ⭐ [softwareEngineering](https://github.com/CTISM-Prof-Henry/softwareEngineering) 
+* ⭐ [softwareTesting](https://github.com/CTISM-Prof-Henry/softwareTesting) 
+* ⭐ [mkdocsTutorial](https://github.com/CTISM-Prof-Henry/mkdocsTutorial) 
 * [sphinxTutorial](https://github.com/CTISM-Prof-Henry/sphinxTutorial)
 
 ### <img src="images/favicon_ufsm_96x96.png" width="16" height="16" alt="brasão ufsm"> Organização de computadores
 
-* [computerOrganization](https://github.com/CTISM-Prof-Henry/computerOrganization) ⭐
+* ⭐ [computerOrganization](https://github.com/CTISM-Prof-Henry/computerOrganization) 
 
 #### Atividades 
 
@@ -71,8 +71,6 @@ para vê-los!
 
 ### <img src="images/favicon_ufsm_96x96.png" width="16" height="16" alt="brasão ufsm"> Desenvolvimento frontend
 
-HTML, CSS, Javascript
-
 * [webEssentials](https://github.com/CTISM-Prof-Henry/webEssentials) 
 * [indexedDB](https://github.com/CTISM-Prof-Henry/indexedDB) 
 
@@ -88,17 +86,17 @@ HTML, CSS, Javascript
 
 ### <img src="images/favicon_ufsm_96x96.png" width="16" height="16" alt="brasão ufsm"> Desenvolvimento backend
 
-* [pythonEssentials](https://github.com/CTISM-Prof-Henry/pythonEssentials) ⭐
-* [pythonBasic](https://github.com/CTISM-Prof-Henry/pythonBasic) ⭐
+* ⭐ [pythonEssentials](https://github.com/CTISM-Prof-Henry/pythonEssentials) 
+* ⭐ [pythonBasic](https://github.com/CTISM-Prof-Henry/pythonBasic) 
 * [pythonRecursion](https://github.com/CTISM-Prof-Henry/pythonRecursion)
-* [pythonSelenium](https://github.com/CTISM-Prof-Henry/pythonSelenium) ⭐ 
-* [pythonFlask](https://github.com/CTISM-Prof-Henry/pythonFlask) ⭐
+* ⭐ [pythonSelenium](https://github.com/CTISM-Prof-Henry/pythonSelenium) 
+* ⭐ [pythonFlask](https://github.com/CTISM-Prof-Henry/pythonFlask) 
 * [pythonDecorators](https://github.com/CTISM-Prof-Henry/pythonDecorators)
 * [pythonScopes](https://github.com/CTISM-Prof-Henry/pythonScopes)
 * [pythonSnake](https://github.com/CTISM-Prof-Henry/pythonSnake)
 * [pythonClasses](https://github.com/CTISM-Prof-Henry/pythonClasses)
-* [pythonModules](https://github.com/CTISM-Prof-Henry/pythonModules) ⭐
-* [pythonSqlite](https://github.com/CTISM-Prof-Henry/pythonSqlite) ⭐
+* ⭐ [pythonModules](https://github.com/CTISM-Prof-Henry/pythonModules) 
+* ⭐ [pythonSqlite](https://github.com/CTISM-Prof-Henry/pythonSqlite) 
 
 #### Atividades 
 
