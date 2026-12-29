@@ -1,4 +1,4 @@
-# material-henry
+# material-prof-henry
 
 Organização para agrupar disciplinas do professor @henryzord.
 
