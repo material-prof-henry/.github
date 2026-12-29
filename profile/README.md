@@ -29,6 +29,10 @@ para vê-los!
 * [menes](https://github.com/CTISM-Prof-Henry/menes)
 * [testeGithubClassroom](https://github.com/CTISM-Prof-Henry/testeGithubClassroom)
 
+### <img src="images/favicon_iffar_96x96.png" width="16" height="16" alt="brasão iffar"> Sistemas distribuídos
+
+* [distributedSystems](https://github.com/material-prof-henry/distributedSystems)
+
 ### <img src="images/favicon_ufsm_96x96.png" width="16" height="16" alt="brasão ufsm"> Projetos
 
 * [hall of smells](https://github.com/CTISM-Prof-Henry/hall-of-smells)
